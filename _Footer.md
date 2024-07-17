@@ -1,1 +1,1 @@
-With ❤️ by Nazneen © ✨ 2024 ✨
+With ❤️ by Nazneen © 🇰🇼 2024 🇰🇼 
